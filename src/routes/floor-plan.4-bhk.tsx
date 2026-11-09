@@ -155,6 +155,8 @@ function FourBhk() {
               links={[
                 { label: "All Floor Plans", to: "/floor-plan" },
                 { label: "5 BHK Floor Plan", to: "/floor-plan/5-bhk" },
+                { label: "4 BHK Duplex Guide", to: "/floor-plan/4-bhk-duplex" },
+                { label: "4 BHK Penthouse Guide", to: "/floor-plan/4-bhk-penthouse" },
                 { label: "View Price & Payment Plan", to: "/price" },
                 { label: "Explore Amenities", to: "/amenities" },
                 { label: "View Location", to: "/location" },

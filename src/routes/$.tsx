@@ -1,9 +1,13 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 
 // Catch-all route so an unmatched URL gets its 404 title and robots noindex
 // in the server-rendered HTML, instead of only after hydration.
 export const Route = createFileRoute("/$")({
   component: NotFoundPage,
+  loader: () => {
+    throw notFound();
+  },
+  notFoundComponent: NotFoundPage,
   head: () => ({
     meta: [
       { title: "Page Not Found | Maruti 360" },

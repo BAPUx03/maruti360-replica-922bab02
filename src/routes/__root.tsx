@@ -1,5 +1,6 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { EnquiryPopup } from "@/components/site/EnquiryPopup";
+import { WhatsAppButton } from "@/components/site/WhatsAppButton";
 import { Toaster } from "@/components/ui/sonner";
 import {
   Outlet,
@@ -105,6 +106,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Prata&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500&family=Montserrat:wght@300;400;500&display=swap",
       },
+      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
     ],
     scripts: [
@@ -149,6 +151,7 @@ function RootComponent() {
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
       <EnquiryPopup />
+      <WhatsAppButton />
       <Toaster position="top-center" richColors />
     </QueryClientProvider>
   );

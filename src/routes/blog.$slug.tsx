@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { pageSchema, seoHead } from "@/lib/seo-defaults";
 import { PROJECT_FACTS } from "@/lib/project-facts";
-import { getBlogPost, BLOG_BYLINE } from "@/lib/blog-posts";
+import { getBlogPost, BLOG_BYLINE, type BlogPost } from "@/lib/blog-posts";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { EnquiryCta } from "@/components/site/EnquiryCta";
@@ -9,7 +9,7 @@ import { Reveal } from "@/components/site/Reveal";
 
 export const Route = createFileRoute("/blog/$slug")({
   component: BlogArticlePage,
-  loader: ({ params }) => {
+  loader: ({ params }): BlogPost => {
     const post = getBlogPost(params.slug);
     if (!post) throw notFound();
     return post;
@@ -52,7 +52,7 @@ export const Route = createFileRoute("/blog/$slug")({
 });
 
 function BlogArticlePage() {
-  const post = Route.useLoaderData();
+  const post: BlogPost = Route.useLoaderData();
 
   return (
     <div className="min-h-screen bg-surface">

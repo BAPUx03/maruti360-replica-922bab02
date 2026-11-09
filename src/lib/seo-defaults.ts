@@ -1,4 +1,5 @@
 import { PROJECT_FACTS, PUBLIC_ROUTES } from "@/lib/project-facts";
+import { LANDING_PAGES } from "@/content/landing-pages";
 
 export const SITE = PROJECT_FACTS.canonicalBase;
 export const SITE_NAME = PROJECT_FACTS.brand;
@@ -147,6 +148,23 @@ export const SEO_DEFAULTS: Record<string, SeoMeta> = {
     description:
       "Read how Maruti 360 collects, uses, stores and protects information submitted through enquiry forms, WhatsApp and site-visit bookings.",
   },
+  ...Object.fromEntries(
+    Object.values(LANDING_PAGES).map((page) => [
+      page.path,
+      {
+        path: page.path,
+        title: page.title,
+        description: page.description,
+        og_image: `${SITE}${
+          page.path.startsWith("/floor-plan/")
+            ? "/og/maruti-360-floor-plan.jpg"
+            : page.path === "/sample-house"
+              ? "/og/maruti-360-gallery.jpg"
+              : "/og/maruti-360-location.jpg"
+        }`,
+      },
+    ]),
+  ),
 };
 
 export const SEO_PATHS: readonly string[] = PUBLIC_ROUTES;

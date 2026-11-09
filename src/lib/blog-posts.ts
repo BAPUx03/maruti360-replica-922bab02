@@ -451,9 +451,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         h2: "Inside the sample residence",
-        paragraphs: [
-          "A sample flat is styled to sell. Read it critically:",
-        ],
+        paragraphs: ["A sample flat is styled to sell. Read it critically:"],
         list: [
           "Ask which fittings, finishes and appliances are part of the handover and which are staging",
           "Check whether internal walls in the sample match the sanctioned plan",
@@ -584,6 +582,108 @@ export const BLOG_POSTS: BlogPost[] = [
     relatedLinks: [
       { label: "RERA & Legal Details", to: "/rera-legal" },
       { label: "Price & Payment Plan", to: "/price" },
+      { label: "Contact Us", to: "/contact-us" },
+    ],
+  },
+  {
+    slug: "best-areas-for-luxury-flats-in-ahmedabad",
+    title: "Best Areas for Luxury Flats in Ahmedabad | Buyer Guide",
+    description:
+      "A practical framework for comparing Ahmedabad neighbourhoods when searching for a luxury flat: address, routes, plans and verified project details.",
+    h1: "How to Compare Areas for Luxury Flats in Ahmedabad",
+    intro:
+      "There is no single best neighbourhood for every homebuyer. Compare exact project addresses, current routes, approved plans and written terms against the way you actually live; use this guide as a checklist, not a ranking of localities.",
+    publishedDate: "2026-11-07",
+    sections: [
+      {
+        h2: "Build a shortlist around your routine",
+        paragraphs: [
+          "Buyers may compare areas such as S.G. Highway, ISKCON and Ambli, Bodakdev, Vastrapur, Thaltej, Sindhu Bhavan Road and Shela. Treat these as search areas rather than a promise about price, commute or neighbourhood character; conditions vary by exact address and can change over time.",
+          "List the places you visit most often, then check realistic routes from each shortlisted address at the times you expect to travel.",
+        ],
+      },
+      {
+        h2: "Compare the specific address, not the area label",
+        paragraphs: [
+          "For each property, verify the official address, approach road and access arrangements. Visit the location, inspect the surroundings and independently check any quoted distance or travel-time claim using your own destinations and current traffic conditions.",
+        ],
+        list: [
+          "Check the project's exact address and visit route",
+          "Compare current routes to work, school, healthcare and family",
+          "Ask for current approved plans and unit-specific area details",
+          "Verify project registration and declarations through official records",
+          "Compare written availability, price and payment terms",
+        ],
+      },
+      {
+        h2: "Where Maruti 360 is located",
+        paragraphs: [
+          "Maruti 360 is located off S.G. Highway near Karnavati Club in Ahmedabad and lists 4 BHK and 5 BHK residences. This does not establish a particular distance or travel time to other neighbourhoods; use the exact address and a current map when comparing locations.",
+        ],
+      },
+      {
+        h2: "Keep market and legal claims verifiable",
+        paragraphs: [
+          "Descriptions such as best, premium or high-growth are not substitutes for evidence. Verify current project information, compare the same unit configuration across options and ask an independent professional to review legal or financial questions before you commit.",
+        ],
+      },
+    ],
+    relatedLinks: [
+      { label: "Maruti 360 Location", to: "/location" },
+      {
+        label: "4 BHK Flats Near ISKCON: What to Verify",
+        to: "/4-bhk-flats-near-iskcon-ahmedabad",
+      },
+      { label: "Flats Near Karnavati Club", to: "/flats-near-karnavati-club-ahmedabad" },
+      { label: "Contact Us", to: "/contact-us" },
+    ],
+  },
+  {
+    slug: "stamp-duty-registration-charges-ahmedabad",
+    title: "Stamp Duty & Registration for Ahmedabad Home Buyers",
+    description:
+      "Understand the costs to ask about when buying a home in Ahmedabad, including stamp duty, registration, GST and project charges. Verify current rates officially.",
+    h1: "Stamp Duty and Registration: Costs to Check in Ahmedabad",
+    intro:
+      "A home's quoted price may not include every government or project charge. The applicable amounts depend on current rules and the transaction; use this overview to prepare questions, then verify the figures with official sources and qualified advisers.",
+    publishedDate: "2026-11-07",
+    sections: [
+      {
+        h2: "Ask how stamp duty and registration are calculated",
+        paragraphs: [
+          "Stamp duty and registration charges are separate costs associated with documenting and registering a property transaction. The applicable calculation can depend on current state rules and transaction details. Request an itemised estimate for the specific property and confirm current requirements with the Gujarat Stamp and Registration Department or a qualified local professional.",
+        ],
+      },
+      {
+        h2: "Check whether GST applies to the transaction",
+        paragraphs: [
+          "Tax treatment can depend on the property's construction and completion status and other details. Ask the seller for the basis of any GST amount in the cost sheet, and confirm the current treatment with a qualified tax professional before relying on an estimate.",
+        ],
+      },
+      {
+        h2: "Request a complete written cost sheet",
+        paragraphs: [
+          "Ask the project team to separate government charges from project-specific charges and explain when each amount is due. Do not rely on a headline percentage or an old example when comparing properties.",
+        ],
+        list: [
+          "Stamp duty and registration charges, with the calculation basis",
+          "GST, if applicable, and the reason it applies",
+          "Maintenance or other deposits and their refund terms",
+          "Parking or utility charges, if any",
+          "Payment milestones, cancellation terms and applicable taxes",
+        ],
+      },
+      {
+        h2: "Verify current figures before booking",
+        paragraphs: [
+          "Rates, exemptions and procedures can change, and individual circumstances may affect the final amount. Confirm current requirements through official government sources, have the cost sheet explained in writing and seek independent legal or tax advice for your situation. This article is general information, not legal or tax advice.",
+        ],
+      },
+    ],
+    relatedLinks: [
+      { label: "Maruti 360 Price & Payment Plan", to: "/price" },
+      { label: "RERA & Legal Details", to: "/rera-legal" },
+      { label: "Maruti 360 Brochure", to: "/brochure" },
       { label: "Contact Us", to: "/contact-us" },
     ],
   },

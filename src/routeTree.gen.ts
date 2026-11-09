@@ -11,6 +11,8 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as SplatRouteImport } from './routes/$'
+import { Route as R4BhkFlatsNearIskconAhmedabadRouteImport } from './routes/4-bhk-flats-near-iskcon-ahmedabad'
+import { Route as R5BhkFlatsSgHighwayAhmedabadRouteImport } from './routes/5-bhk-flats-sg-highway-ahmedabad'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AmenitiesRouteImport } from './routes/amenities'
@@ -19,13 +21,18 @@ import { Route as ConstructionUpdateRouteImport } from './routes/construction-up
 import { Route as ContactUsRouteImport } from './routes/contact-us'
 import { Route as DeveloperRouteImport } from './routes/developer'
 import { Route as FaqRouteImport } from './routes/faq'
+import { Route as FlatsNearKarnavatiClubAhmedabadRouteImport } from './routes/flats-near-karnavati-club-ahmedabad'
 import { Route as GalleryRouteImport } from './routes/gallery'
+import { Route as HighRiseApartmentsAhmedabadRouteImport } from './routes/high-rise-apartments-ahmedabad'
 import { Route as LocationRouteImport } from './routes/location'
+import { Route as LuxuryApartmentsAmbliRoadAhmedabadRouteImport } from './routes/luxury-apartments-ambli-road-ahmedabad'
 import { Route as McpRouteImport } from './routes/mcp'
+import { Route as PenthouseInAhmedabadRouteImport } from './routes/penthouse-in-ahmedabad'
 import { Route as PriceRouteImport } from './routes/price'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as ReraLegalRouteImport } from './routes/rera-legal'
 import { Route as ReviewsRouteImport } from './routes/reviews'
+import { Route as SampleHouseRouteImport } from './routes/sample-house'
 import { Route as SecureLoginRouteImport } from './routes/secure-login'
 import { Route as SiteVisitRouteImport } from './routes/site-visit'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
@@ -36,7 +43,11 @@ import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as FloorPlanIndexRouteImport } from './routes/floor-plan.index'
 import { Route as FloorPlan4BhkRouteImport } from './routes/floor-plan.4-bhk'
+import { Route as FloorPlan4BhkDuplexRouteImport } from './routes/floor-plan.4-bhk-duplex'
+import { Route as FloorPlan4BhkPenthouseRouteImport } from './routes/floor-plan.4-bhk-penthouse'
 import { Route as FloorPlan5BhkRouteImport } from './routes/floor-plan.5-bhk'
+import { Route as FloorPlan5BhkDuplexRouteImport } from './routes/floor-plan.5-bhk-duplex'
+import { Route as FloorPlan5BhkPenthouseRouteImport } from './routes/floor-plan.5-bhk-penthouse'
 import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
 
 const IndexRoute = IndexRouteImport.update({
@@ -49,6 +60,18 @@ const SplatRoute = SplatRouteImport.update({
   path: '/$',
   getParentRoute: () => rootRouteImport,
 } as any)
+const R4BhkFlatsNearIskconAhmedabadRoute =
+  R4BhkFlatsNearIskconAhmedabadRouteImport.update({
+    id: '/4-bhk-flats-near-iskcon-ahmedabad',
+    path: '/4-bhk-flats-near-iskcon-ahmedabad',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const R5BhkFlatsSgHighwayAhmedabadRoute =
+  R5BhkFlatsSgHighwayAhmedabadRouteImport.update({
+    id: '/5-bhk-flats-sg-highway-ahmedabad',
+    path: '/5-bhk-flats-sg-highway-ahmedabad',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
@@ -89,19 +112,42 @@ const FaqRoute = FaqRouteImport.update({
   path: '/faq',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FlatsNearKarnavatiClubAhmedabadRoute =
+  FlatsNearKarnavatiClubAhmedabadRouteImport.update({
+    id: '/flats-near-karnavati-club-ahmedabad',
+    path: '/flats-near-karnavati-club-ahmedabad',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const GalleryRoute = GalleryRouteImport.update({
   id: '/gallery',
   path: '/gallery',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HighRiseApartmentsAhmedabadRoute =
+  HighRiseApartmentsAhmedabadRouteImport.update({
+    id: '/high-rise-apartments-ahmedabad',
+    path: '/high-rise-apartments-ahmedabad',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const LocationRoute = LocationRouteImport.update({
   id: '/location',
   path: '/location',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LuxuryApartmentsAmbliRoadAhmedabadRoute =
+  LuxuryApartmentsAmbliRoadAhmedabadRouteImport.update({
+    id: '/luxury-apartments-ambli-road-ahmedabad',
+    path: '/luxury-apartments-ambli-road-ahmedabad',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const McpRoute = McpRouteImport.update({
   id: '/mcp',
   path: '/mcp',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PenthouseInAhmedabadRoute = PenthouseInAhmedabadRouteImport.update({
+  id: '/penthouse-in-ahmedabad',
+  path: '/penthouse-in-ahmedabad',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PriceRoute = PriceRouteImport.update({
@@ -122,6 +168,11 @@ const ReraLegalRoute = ReraLegalRouteImport.update({
 const ReviewsRoute = ReviewsRouteImport.update({
   id: '/reviews',
   path: '/reviews',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SampleHouseRoute = SampleHouseRouteImport.update({
+  id: '/sample-house',
+  path: '/sample-house',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SecureLoginRoute = SecureLoginRouteImport.update({
@@ -176,9 +227,29 @@ const FloorPlan4BhkRoute = FloorPlan4BhkRouteImport.update({
   path: '/floor-plan/4-bhk',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FloorPlan4BhkDuplexRoute = FloorPlan4BhkDuplexRouteImport.update({
+  id: '/floor-plan/4-bhk-duplex',
+  path: '/floor-plan/4-bhk-duplex',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FloorPlan4BhkPenthouseRoute = FloorPlan4BhkPenthouseRouteImport.update({
+  id: '/floor-plan/4-bhk-penthouse',
+  path: '/floor-plan/4-bhk-penthouse',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FloorPlan5BhkRoute = FloorPlan5BhkRouteImport.update({
   id: '/floor-plan/5-bhk',
   path: '/floor-plan/5-bhk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FloorPlan5BhkDuplexRoute = FloorPlan5BhkDuplexRouteImport.update({
+  id: '/floor-plan/5-bhk-duplex',
+  path: '/floor-plan/5-bhk-duplex',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FloorPlan5BhkPenthouseRoute = FloorPlan5BhkPenthouseRouteImport.update({
+  id: '/floor-plan/5-bhk-penthouse',
+  path: '/floor-plan/5-bhk-penthouse',
   getParentRoute: () => rootRouteImport,
 } as any)
 const Char91DotmcpChar93InvokeToolToolRoute =
@@ -191,6 +262,8 @@ const Char91DotmcpChar93InvokeToolToolRoute =
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$': typeof SplatRoute
+  '/4-bhk-flats-near-iskcon-ahmedabad': typeof R4BhkFlatsNearIskconAhmedabadRoute
+  '/5-bhk-flats-sg-highway-ahmedabad': typeof R5BhkFlatsSgHighwayAhmedabadRoute
   '/about': typeof AboutRoute
   '/admin': typeof AdminRoute
   '/amenities': typeof AmenitiesRoute
@@ -199,13 +272,18 @@ export interface FileRoutesByFullPath {
   '/contact-us': typeof ContactUsRoute
   '/developer': typeof DeveloperRoute
   '/faq': typeof FaqRoute
+  '/flats-near-karnavati-club-ahmedabad': typeof FlatsNearKarnavatiClubAhmedabadRoute
   '/gallery': typeof GalleryRoute
+  '/high-rise-apartments-ahmedabad': typeof HighRiseApartmentsAhmedabadRoute
   '/location': typeof LocationRoute
+  '/luxury-apartments-ambli-road-ahmedabad': typeof LuxuryApartmentsAmbliRoadAhmedabadRoute
   '/mcp': typeof McpRoute
+  '/penthouse-in-ahmedabad': typeof PenthouseInAhmedabadRoute
   '/price': typeof PriceRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/rera-legal': typeof ReraLegalRoute
   '/reviews': typeof ReviewsRoute
+  '/sample-house': typeof SampleHouseRoute
   '/secure-login': typeof SecureLoginRoute
   '/site-visit': typeof SiteVisitRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -214,7 +292,11 @@ export interface FileRoutesByFullPath {
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/floor-plan/4-bhk': typeof FloorPlan4BhkRoute
+  '/floor-plan/4-bhk-duplex': typeof FloorPlan4BhkDuplexRoute
+  '/floor-plan/4-bhk-penthouse': typeof FloorPlan4BhkPenthouseRoute
   '/floor-plan/5-bhk': typeof FloorPlan5BhkRoute
+  '/floor-plan/5-bhk-duplex': typeof FloorPlan5BhkDuplexRoute
+  '/floor-plan/5-bhk-penthouse': typeof FloorPlan5BhkPenthouseRoute
   '/blog/': typeof BlogIndexRoute
   '/floor-plan/': typeof FloorPlanIndexRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
@@ -222,6 +304,8 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$': typeof SplatRoute
+  '/4-bhk-flats-near-iskcon-ahmedabad': typeof R4BhkFlatsNearIskconAhmedabadRoute
+  '/5-bhk-flats-sg-highway-ahmedabad': typeof R5BhkFlatsSgHighwayAhmedabadRoute
   '/about': typeof AboutRoute
   '/admin': typeof AdminRoute
   '/amenities': typeof AmenitiesRoute
@@ -230,13 +314,18 @@ export interface FileRoutesByTo {
   '/contact-us': typeof ContactUsRoute
   '/developer': typeof DeveloperRoute
   '/faq': typeof FaqRoute
+  '/flats-near-karnavati-club-ahmedabad': typeof FlatsNearKarnavatiClubAhmedabadRoute
   '/gallery': typeof GalleryRoute
+  '/high-rise-apartments-ahmedabad': typeof HighRiseApartmentsAhmedabadRoute
   '/location': typeof LocationRoute
+  '/luxury-apartments-ambli-road-ahmedabad': typeof LuxuryApartmentsAmbliRoadAhmedabadRoute
   '/mcp': typeof McpRoute
+  '/penthouse-in-ahmedabad': typeof PenthouseInAhmedabadRoute
   '/price': typeof PriceRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/rera-legal': typeof ReraLegalRoute
   '/reviews': typeof ReviewsRoute
+  '/sample-house': typeof SampleHouseRoute
   '/secure-login': typeof SecureLoginRoute
   '/site-visit': typeof SiteVisitRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -245,7 +334,11 @@ export interface FileRoutesByTo {
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/floor-plan/4-bhk': typeof FloorPlan4BhkRoute
+  '/floor-plan/4-bhk-duplex': typeof FloorPlan4BhkDuplexRoute
+  '/floor-plan/4-bhk-penthouse': typeof FloorPlan4BhkPenthouseRoute
   '/floor-plan/5-bhk': typeof FloorPlan5BhkRoute
+  '/floor-plan/5-bhk-duplex': typeof FloorPlan5BhkDuplexRoute
+  '/floor-plan/5-bhk-penthouse': typeof FloorPlan5BhkPenthouseRoute
   '/blog': typeof BlogIndexRoute
   '/floor-plan': typeof FloorPlanIndexRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
@@ -254,6 +347,8 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/$': typeof SplatRoute
+  '/4-bhk-flats-near-iskcon-ahmedabad': typeof R4BhkFlatsNearIskconAhmedabadRoute
+  '/5-bhk-flats-sg-highway-ahmedabad': typeof R5BhkFlatsSgHighwayAhmedabadRoute
   '/about': typeof AboutRoute
   '/admin': typeof AdminRoute
   '/amenities': typeof AmenitiesRoute
@@ -262,13 +357,18 @@ export interface FileRoutesById {
   '/contact-us': typeof ContactUsRoute
   '/developer': typeof DeveloperRoute
   '/faq': typeof FaqRoute
+  '/flats-near-karnavati-club-ahmedabad': typeof FlatsNearKarnavatiClubAhmedabadRoute
   '/gallery': typeof GalleryRoute
+  '/high-rise-apartments-ahmedabad': typeof HighRiseApartmentsAhmedabadRoute
   '/location': typeof LocationRoute
+  '/luxury-apartments-ambli-road-ahmedabad': typeof LuxuryApartmentsAmbliRoadAhmedabadRoute
   '/mcp': typeof McpRoute
+  '/penthouse-in-ahmedabad': typeof PenthouseInAhmedabadRoute
   '/price': typeof PriceRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/rera-legal': typeof ReraLegalRoute
   '/reviews': typeof ReviewsRoute
+  '/sample-house': typeof SampleHouseRoute
   '/secure-login': typeof SecureLoginRoute
   '/site-visit': typeof SiteVisitRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -277,7 +377,11 @@ export interface FileRoutesById {
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/floor-plan/4-bhk': typeof FloorPlan4BhkRoute
+  '/floor-plan/4-bhk-duplex': typeof FloorPlan4BhkDuplexRoute
+  '/floor-plan/4-bhk-penthouse': typeof FloorPlan4BhkPenthouseRoute
   '/floor-plan/5-bhk': typeof FloorPlan5BhkRoute
+  '/floor-plan/5-bhk-duplex': typeof FloorPlan5BhkDuplexRoute
+  '/floor-plan/5-bhk-penthouse': typeof FloorPlan5BhkPenthouseRoute
   '/blog/': typeof BlogIndexRoute
   '/floor-plan/': typeof FloorPlanIndexRoute
   '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
@@ -287,6 +391,8 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/$'
+    | '/4-bhk-flats-near-iskcon-ahmedabad'
+    | '/5-bhk-flats-sg-highway-ahmedabad'
     | '/about'
     | '/admin'
     | '/amenities'
@@ -295,13 +401,18 @@ export interface FileRouteTypes {
     | '/contact-us'
     | '/developer'
     | '/faq'
+    | '/flats-near-karnavati-club-ahmedabad'
     | '/gallery'
+    | '/high-rise-apartments-ahmedabad'
     | '/location'
+    | '/luxury-apartments-ambli-road-ahmedabad'
     | '/mcp'
+    | '/penthouse-in-ahmedabad'
     | '/price'
     | '/privacy-policy'
     | '/rera-legal'
     | '/reviews'
+    | '/sample-house'
     | '/secure-login'
     | '/site-visit'
     | '/sitemap.xml'
@@ -310,7 +421,11 @@ export interface FileRouteTypes {
     | '/.well-known/oauth-protected-resource'
     | '/blog/$slug'
     | '/floor-plan/4-bhk'
+    | '/floor-plan/4-bhk-duplex'
+    | '/floor-plan/4-bhk-penthouse'
     | '/floor-plan/5-bhk'
+    | '/floor-plan/5-bhk-duplex'
+    | '/floor-plan/5-bhk-penthouse'
     | '/blog/'
     | '/floor-plan/'
     | '/.mcp/invoke-tool/$tool'
@@ -318,6 +433,8 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/$'
+    | '/4-bhk-flats-near-iskcon-ahmedabad'
+    | '/5-bhk-flats-sg-highway-ahmedabad'
     | '/about'
     | '/admin'
     | '/amenities'
@@ -326,13 +443,18 @@ export interface FileRouteTypes {
     | '/contact-us'
     | '/developer'
     | '/faq'
+    | '/flats-near-karnavati-club-ahmedabad'
     | '/gallery'
+    | '/high-rise-apartments-ahmedabad'
     | '/location'
+    | '/luxury-apartments-ambli-road-ahmedabad'
     | '/mcp'
+    | '/penthouse-in-ahmedabad'
     | '/price'
     | '/privacy-policy'
     | '/rera-legal'
     | '/reviews'
+    | '/sample-house'
     | '/secure-login'
     | '/site-visit'
     | '/sitemap.xml'
@@ -341,7 +463,11 @@ export interface FileRouteTypes {
     | '/.well-known/oauth-protected-resource'
     | '/blog/$slug'
     | '/floor-plan/4-bhk'
+    | '/floor-plan/4-bhk-duplex'
+    | '/floor-plan/4-bhk-penthouse'
     | '/floor-plan/5-bhk'
+    | '/floor-plan/5-bhk-duplex'
+    | '/floor-plan/5-bhk-penthouse'
     | '/blog'
     | '/floor-plan'
     | '/.mcp/invoke-tool/$tool'
@@ -349,6 +475,8 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/$'
+    | '/4-bhk-flats-near-iskcon-ahmedabad'
+    | '/5-bhk-flats-sg-highway-ahmedabad'
     | '/about'
     | '/admin'
     | '/amenities'
@@ -357,13 +485,18 @@ export interface FileRouteTypes {
     | '/contact-us'
     | '/developer'
     | '/faq'
+    | '/flats-near-karnavati-club-ahmedabad'
     | '/gallery'
+    | '/high-rise-apartments-ahmedabad'
     | '/location'
+    | '/luxury-apartments-ambli-road-ahmedabad'
     | '/mcp'
+    | '/penthouse-in-ahmedabad'
     | '/price'
     | '/privacy-policy'
     | '/rera-legal'
     | '/reviews'
+    | '/sample-house'
     | '/secure-login'
     | '/site-visit'
     | '/sitemap.xml'
@@ -372,7 +505,11 @@ export interface FileRouteTypes {
     | '/.well-known/oauth-protected-resource'
     | '/blog/$slug'
     | '/floor-plan/4-bhk'
+    | '/floor-plan/4-bhk-duplex'
+    | '/floor-plan/4-bhk-penthouse'
     | '/floor-plan/5-bhk'
+    | '/floor-plan/5-bhk-duplex'
+    | '/floor-plan/5-bhk-penthouse'
     | '/blog/'
     | '/floor-plan/'
     | '/.mcp/invoke-tool/$tool'
@@ -381,6 +518,8 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   SplatRoute: typeof SplatRoute
+  R4BhkFlatsNearIskconAhmedabadRoute: typeof R4BhkFlatsNearIskconAhmedabadRoute
+  R5BhkFlatsSgHighwayAhmedabadRoute: typeof R5BhkFlatsSgHighwayAhmedabadRoute
   AboutRoute: typeof AboutRoute
   AdminRoute: typeof AdminRoute
   AmenitiesRoute: typeof AmenitiesRoute
@@ -389,13 +528,18 @@ export interface RootRouteChildren {
   ContactUsRoute: typeof ContactUsRoute
   DeveloperRoute: typeof DeveloperRoute
   FaqRoute: typeof FaqRoute
+  FlatsNearKarnavatiClubAhmedabadRoute: typeof FlatsNearKarnavatiClubAhmedabadRoute
   GalleryRoute: typeof GalleryRoute
+  HighRiseApartmentsAhmedabadRoute: typeof HighRiseApartmentsAhmedabadRoute
   LocationRoute: typeof LocationRoute
+  LuxuryApartmentsAmbliRoadAhmedabadRoute: typeof LuxuryApartmentsAmbliRoadAhmedabadRoute
   McpRoute: typeof McpRoute
+  PenthouseInAhmedabadRoute: typeof PenthouseInAhmedabadRoute
   PriceRoute: typeof PriceRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   ReraLegalRoute: typeof ReraLegalRoute
   ReviewsRoute: typeof ReviewsRoute
+  SampleHouseRoute: typeof SampleHouseRoute
   SecureLoginRoute: typeof SecureLoginRoute
   SiteVisitRoute: typeof SiteVisitRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -404,7 +548,11 @@ export interface RootRouteChildren {
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   BlogSlugRoute: typeof BlogSlugRoute
   FloorPlan4BhkRoute: typeof FloorPlan4BhkRoute
+  FloorPlan4BhkDuplexRoute: typeof FloorPlan4BhkDuplexRoute
+  FloorPlan4BhkPenthouseRoute: typeof FloorPlan4BhkPenthouseRoute
   FloorPlan5BhkRoute: typeof FloorPlan5BhkRoute
+  FloorPlan5BhkDuplexRoute: typeof FloorPlan5BhkDuplexRoute
+  FloorPlan5BhkPenthouseRoute: typeof FloorPlan5BhkPenthouseRoute
   BlogIndexRoute: typeof BlogIndexRoute
   FloorPlanIndexRoute: typeof FloorPlanIndexRoute
   Char91DotmcpChar93InvokeToolToolRoute: typeof Char91DotmcpChar93InvokeToolToolRoute
@@ -424,6 +572,20 @@ declare module '@tanstack/react-router' {
       path: '/$'
       fullPath: '/$'
       preLoaderRoute: typeof SplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/4-bhk-flats-near-iskcon-ahmedabad': {
+      id: '/4-bhk-flats-near-iskcon-ahmedabad'
+      path: '/4-bhk-flats-near-iskcon-ahmedabad'
+      fullPath: '/4-bhk-flats-near-iskcon-ahmedabad'
+      preLoaderRoute: typeof R4BhkFlatsNearIskconAhmedabadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/5-bhk-flats-sg-highway-ahmedabad': {
+      id: '/5-bhk-flats-sg-highway-ahmedabad'
+      path: '/5-bhk-flats-sg-highway-ahmedabad'
+      fullPath: '/5-bhk-flats-sg-highway-ahmedabad'
+      preLoaderRoute: typeof R5BhkFlatsSgHighwayAhmedabadRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -482,11 +644,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FaqRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/flats-near-karnavati-club-ahmedabad': {
+      id: '/flats-near-karnavati-club-ahmedabad'
+      path: '/flats-near-karnavati-club-ahmedabad'
+      fullPath: '/flats-near-karnavati-club-ahmedabad'
+      preLoaderRoute: typeof FlatsNearKarnavatiClubAhmedabadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/gallery': {
       id: '/gallery'
       path: '/gallery'
       fullPath: '/gallery'
       preLoaderRoute: typeof GalleryRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/high-rise-apartments-ahmedabad': {
+      id: '/high-rise-apartments-ahmedabad'
+      path: '/high-rise-apartments-ahmedabad'
+      fullPath: '/high-rise-apartments-ahmedabad'
+      preLoaderRoute: typeof HighRiseApartmentsAhmedabadRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/location': {
@@ -496,11 +672,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LocationRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/luxury-apartments-ambli-road-ahmedabad': {
+      id: '/luxury-apartments-ambli-road-ahmedabad'
+      path: '/luxury-apartments-ambli-road-ahmedabad'
+      fullPath: '/luxury-apartments-ambli-road-ahmedabad'
+      preLoaderRoute: typeof LuxuryApartmentsAmbliRoadAhmedabadRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/mcp': {
       id: '/mcp'
       path: '/mcp'
       fullPath: '/mcp'
       preLoaderRoute: typeof McpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/penthouse-in-ahmedabad': {
+      id: '/penthouse-in-ahmedabad'
+      path: '/penthouse-in-ahmedabad'
+      fullPath: '/penthouse-in-ahmedabad'
+      preLoaderRoute: typeof PenthouseInAhmedabadRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/price': {
@@ -529,6 +719,13 @@ declare module '@tanstack/react-router' {
       path: '/reviews'
       fullPath: '/reviews'
       preLoaderRoute: typeof ReviewsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sample-house': {
+      id: '/sample-house'
+      path: '/sample-house'
+      fullPath: '/sample-house'
+      preLoaderRoute: typeof SampleHouseRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/secure-login': {
@@ -601,11 +798,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FloorPlan4BhkRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/floor-plan/4-bhk-duplex': {
+      id: '/floor-plan/4-bhk-duplex'
+      path: '/floor-plan/4-bhk-duplex'
+      fullPath: '/floor-plan/4-bhk-duplex'
+      preLoaderRoute: typeof FloorPlan4BhkDuplexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/floor-plan/4-bhk-penthouse': {
+      id: '/floor-plan/4-bhk-penthouse'
+      path: '/floor-plan/4-bhk-penthouse'
+      fullPath: '/floor-plan/4-bhk-penthouse'
+      preLoaderRoute: typeof FloorPlan4BhkPenthouseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/floor-plan/5-bhk': {
       id: '/floor-plan/5-bhk'
       path: '/floor-plan/5-bhk'
       fullPath: '/floor-plan/5-bhk'
       preLoaderRoute: typeof FloorPlan5BhkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/floor-plan/5-bhk-duplex': {
+      id: '/floor-plan/5-bhk-duplex'
+      path: '/floor-plan/5-bhk-duplex'
+      fullPath: '/floor-plan/5-bhk-duplex'
+      preLoaderRoute: typeof FloorPlan5BhkDuplexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/floor-plan/5-bhk-penthouse': {
+      id: '/floor-plan/5-bhk-penthouse'
+      path: '/floor-plan/5-bhk-penthouse'
+      fullPath: '/floor-plan/5-bhk-penthouse'
+      preLoaderRoute: typeof FloorPlan5BhkPenthouseRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/.mcp/invoke-tool/$tool': {
@@ -621,6 +846,8 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   SplatRoute: SplatRoute,
+  R4BhkFlatsNearIskconAhmedabadRoute: R4BhkFlatsNearIskconAhmedabadRoute,
+  R5BhkFlatsSgHighwayAhmedabadRoute: R5BhkFlatsSgHighwayAhmedabadRoute,
   AboutRoute: AboutRoute,
   AdminRoute: AdminRoute,
   AmenitiesRoute: AmenitiesRoute,
@@ -629,13 +856,19 @@ const rootRouteChildren: RootRouteChildren = {
   ContactUsRoute: ContactUsRoute,
   DeveloperRoute: DeveloperRoute,
   FaqRoute: FaqRoute,
+  FlatsNearKarnavatiClubAhmedabadRoute: FlatsNearKarnavatiClubAhmedabadRoute,
   GalleryRoute: GalleryRoute,
+  HighRiseApartmentsAhmedabadRoute: HighRiseApartmentsAhmedabadRoute,
   LocationRoute: LocationRoute,
+  LuxuryApartmentsAmbliRoadAhmedabadRoute:
+    LuxuryApartmentsAmbliRoadAhmedabadRoute,
   McpRoute: McpRoute,
+  PenthouseInAhmedabadRoute: PenthouseInAhmedabadRoute,
   PriceRoute: PriceRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   ReraLegalRoute: ReraLegalRoute,
   ReviewsRoute: ReviewsRoute,
+  SampleHouseRoute: SampleHouseRoute,
   SecureLoginRoute: SecureLoginRoute,
   SiteVisitRoute: SiteVisitRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
@@ -645,7 +878,11 @@ const rootRouteChildren: RootRouteChildren = {
     Char91DotwellKnownChar93OauthProtectedResourceRoute,
   BlogSlugRoute: BlogSlugRoute,
   FloorPlan4BhkRoute: FloorPlan4BhkRoute,
+  FloorPlan4BhkDuplexRoute: FloorPlan4BhkDuplexRoute,
+  FloorPlan4BhkPenthouseRoute: FloorPlan4BhkPenthouseRoute,
   FloorPlan5BhkRoute: FloorPlan5BhkRoute,
+  FloorPlan5BhkDuplexRoute: FloorPlan5BhkDuplexRoute,
+  FloorPlan5BhkPenthouseRoute: FloorPlan5BhkPenthouseRoute,
   BlogIndexRoute: BlogIndexRoute,
   FloorPlanIndexRoute: FloorPlanIndexRoute,
   Char91DotmcpChar93InvokeToolToolRoute: Char91DotmcpChar93InvokeToolToolRoute,
