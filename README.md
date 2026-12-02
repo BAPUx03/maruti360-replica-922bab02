@@ -1,3 +1,9 @@
+<div align="center">
+
+![Maruti360 Replica 922bab02](https://readme-typing-svg.demolab.com?font=Inter&size=26&pause=1200&color=7C3AED&center=true&vCenter=true&width=760&height=70&lines=Maruti360%20Replica%20922bab02;Professional+web+project)
+
+</div>
+
 # Maruti360
 
 Very important note: I am the rightful owner and developer of this template. I own all the assets and everything that is contained in it.
@@ -82,17 +88,13 @@ If the source HTML file was the 'homepage' of the original website, the current 
 
 **Deliverable:** A fully functional, visually identical clone rendered at the route `/`.
 
-This project was built with [Lovable](https://lovable.dev).
+**Live app**: https://maruti360-replica..app
 
-**Live app**: https://maruti360-replica.lovable.app
+## Build with 
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/ba7e418d-83ab-4013-89f5-e2b0b358ae75).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- **Ship faster**: describe what you want to build and  handles the code.
+- **Stay in sync**: every change made in  is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into , ready for your next prompt.
 
 ## Development
 
